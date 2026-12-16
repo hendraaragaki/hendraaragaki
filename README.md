@@ -7,7 +7,7 @@ Junior web developer from Central Java, Indonesia. Vocational IT graduate (SMK T
 - **Available for:** Freelance project work, remote junior web dev roles
 - **Contact:** hendramizushima@gmail.com
 
-> WordPress portfolio site: _coming soon — link will be updated here once live._
+> Portfolio site: https://github.com/hendraaragaki/hendraaragaki (static site source: `index.html` in this repo)
 
 ## Projects
 
