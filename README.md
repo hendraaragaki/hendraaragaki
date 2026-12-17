@@ -1,6 +1,6 @@
 # Hendra Mustofa
 
-I build web apps and browser games from a phone in Central Java, Indonesia.
+I build web apps and browser games in Central Java, Indonesia.
 
 My background isn't a CS degree: I graduated from a vocational IT school
 (SMK TKJ, computer & network engineering, 2015), then worked production,
@@ -46,14 +46,12 @@ to read in one sitting, which is the point.
 
 ## Stack I actually use
 
-JavaScript / TypeScript and Node.js, HTML/CSS, Python, WebSockets,
-WordPress. I don't list tools I can't show in a repo.
+JavaScript / TypeScript and Node.js, HTML/CSS, Python, WebSockets.
+I don't list tools I can't show in a repo.
 
 ## Languages
 
-Indonesian (native) · Mandarin (conversational, learning since junior
-high) · English (intermediate, B1) · Japanese (listening, still learning
-to reply).
+Indonesian (native) · English (basic reading/writing).
 
 ## Contact
 
