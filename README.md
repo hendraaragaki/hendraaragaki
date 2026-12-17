@@ -3,7 +3,7 @@
 I build web apps and browser games in Central Java, Indonesia.
 
 My background isn't a CS degree: I graduated from a vocational IT school
-(SMK TKJ, computer & network engineering, 2015), then worked production,
+(SMK Negeri 5 Semarang, Computer and Network Engineering (TKJ), 2015), then worked production,
 sewing, warehouse, and gondola jobs. The warehouse years are why I care
 about the boring parts of software — stock counts that match, flows that
 don't lose an order, screens a tired person can still use correctly.
